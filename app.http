@@ -1,0 +1,44 @@
+### 1 - GET All Players
+GET http://localhost:3000/players/
+
+
+###  API 2 - POST Add New Player
+POST http://localhost:3000/players/
+Content-Type: application/json
+
+{
+  "playerName": "Vishal",
+  "jerseyNumber": 17,
+  "role": "Bowler"
+}
+
+
+###  API 3 - GET Player by ID
+GET http://localhost:3000/players/1/
+
+
+###  API 4 - PUT Update Player Details
+# Example 1 - Update all fields
+PUT http://localhost:3000/players/1/
+Content-Type: application/json
+
+{
+  "playerName": "Maneesh",
+  "jerseyNumber": 54,
+  "role": "All-rounder"
+}
+
+###
+# Example 2 - Update only name and role
+PUT http://localhost:3000/players/2/
+Content-Type: application/json
+
+{
+  "playerName": "Rohit Sharma",
+  "jerseyNumber": 45,
+  "role": "Batsman"
+}
+
+
+###  API 5 - DELETE Player by ID
+DELETE http://localhost:3000/players/3/
